@@ -1,20 +1,20 @@
 {
-  "name": "acryl_datahub_actions",
-  "package": "acryl-datahub-actions",
-  "version": "1.0.0",
-  "title": "مكتبة acryl_datahub_actions — مكتبة datahub_actions للغة APL للغة APL",
-  "description": "مكتبة datahub_actions للغة APL. كلمات عربية للغة APL تلف حزمة datahub_actions.",
-  "entry": "acryl_datahub_actions_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "acryl-datahub-actions"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "acryl_datahub_actions"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-acryl_datahub_actions"
+ "name": "acryl_datahub_actions",
+ "package": "acryl-datahub-actions",
+ "version": "1.0.0",
+ "title": "مكتبة acryl_datahub_actions للغة APL",
+ "description": "مكتبة datahub_actions للغة APL. كلمات عربية للغة APL تلف حزمة datahub_actions.",
+ "entry": "acryl_datahub_actions_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "acryl-datahub-actions"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "acryl_datahub_actions"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-acryl_datahub_actions"
 }
